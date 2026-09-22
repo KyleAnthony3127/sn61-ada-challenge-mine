@@ -1,0 +1,7 @@
+**
+!src/
+!src/app.py
+!src/commit/
+!src/commit/*.js
+!requirements.lock
+!Dockerfile

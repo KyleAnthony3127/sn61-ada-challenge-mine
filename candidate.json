@@ -1,0 +1,166 @@
+{
+  "version": "0.2",
+  "status": "container-verified-not-officially-scored",
+  "releaseQualified": false,
+  "files": {
+    "ads_power.js": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+    "dolphin_anty.js": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+    "gologin.js": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+    "headless.js": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+    "multilogin.js": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+    "octo.js": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+  },
+  "officialSimilarity": null,
+  "officialScore": null,
+  "container": {
+    "tag": "ada-challenge-mine:0.2",
+    "imageId": "sha256:df5e01bb50e2bb5d9e0b5b10b15d6eb1c5e01c7c240c32521cbf93f2b80e345e",
+    "platform": "linux/amd64",
+    "verified": true
+  },
+  "localScoring": {
+    "score": 1.0,
+    "challengeCommit": "cacdf124b84fd13a4eef768785880bbfbde25d2b",
+    "completeCoverage": true,
+    "humanOperated": false,
+    "coverage": {
+      "scheduledDriverRuns": 10,
+      "observedDriverRuns": 10,
+      "scheduledChromeControls": 3,
+      "observedChromeControls": 3
+    },
+    "report": "reports/local-score-result.json"
+  },
+  "latestValidationReport": "reports/dolphin-serial-validation.json",
+  "normalBrowserChecks": {
+    "report": "reports/normal-browser-after-fix.json",
+    "platform": "Linux",
+    "humanOperated": false,
+    "runs": [
+      {
+        "browser": "edge",
+        "version": "Microsoft Edge 153.0.4234.48 unknown",
+        "mode": "headed",
+        "repeat": 1,
+        "productFalsePositives": [],
+        "modeStatus": "classified",
+        "modeCorrect": true,
+        "allChecksPassed": true
+      },
+      {
+        "browser": "edge",
+        "version": "Microsoft Edge 153.0.4234.48 unknown",
+        "mode": "headed",
+        "repeat": 2,
+        "productFalsePositives": [],
+        "modeStatus": "classified",
+        "modeCorrect": true,
+        "allChecksPassed": true
+      },
+      {
+        "browser": "edge",
+        "version": "Microsoft Edge 153.0.4234.48 unknown",
+        "mode": "headed",
+        "repeat": 3,
+        "productFalsePositives": [],
+        "modeStatus": "classified",
+        "modeCorrect": true,
+        "allChecksPassed": true
+      },
+      {
+        "browser": "edge",
+        "version": "Microsoft Edge 153.0.4234.48 unknown",
+        "mode": "headless",
+        "repeat": 1,
+        "productFalsePositives": [],
+        "modeStatus": "classified",
+        "modeCorrect": true,
+        "allChecksPassed": true
+      },
+      {
+        "browser": "edge",
+        "version": "Microsoft Edge 153.0.4234.48 unknown",
+        "mode": "headless",
+        "repeat": 2,
+        "productFalsePositives": [],
+        "modeStatus": "classified",
+        "modeCorrect": true,
+        "allChecksPassed": true
+      },
+      {
+        "browser": "edge",
+        "version": "Microsoft Edge 153.0.4234.48 unknown",
+        "mode": "headless",
+        "repeat": 3,
+        "productFalsePositives": [],
+        "modeStatus": "classified",
+        "modeCorrect": true,
+        "allChecksPassed": true
+      },
+      {
+        "browser": "firefox",
+        "version": "Mozilla Firefox 156.0",
+        "mode": "headed",
+        "repeat": 1,
+        "productFalsePositives": [],
+        "modeStatus": "unsupported",
+        "modeCorrect": null,
+        "allChecksPassed": false
+      },
+      {
+        "browser": "firefox",
+        "version": "Mozilla Firefox 156.0",
+        "mode": "headed",
+        "repeat": 2,
+        "productFalsePositives": [],
+        "modeStatus": "unsupported",
+        "modeCorrect": null,
+        "allChecksPassed": false
+      },
+      {
+        "browser": "firefox",
+        "version": "Mozilla Firefox 156.0",
+        "mode": "headed",
+        "repeat": 3,
+        "productFalsePositives": [],
+        "modeStatus": "unsupported",
+        "modeCorrect": null,
+        "allChecksPassed": false
+      },
+      {
+        "browser": "firefox",
+        "version": "Mozilla Firefox 156.0",
+        "mode": "headless",
+        "repeat": 1,
+        "productFalsePositives": [],
+        "modeStatus": "unsupported",
+        "modeCorrect": null,
+        "allChecksPassed": false
+      },
+      {
+        "browser": "firefox",
+        "version": "Mozilla Firefox 156.0",
+        "mode": "headless",
+        "repeat": 2,
+        "productFalsePositives": [],
+        "modeStatus": "unsupported",
+        "modeCorrect": null,
+        "allChecksPassed": false
+      },
+      {
+        "browser": "firefox",
+        "version": "Mozilla Firefox 156.0",
+        "mode": "headless",
+        "repeat": 3,
+        "productFalsePositives": [],
+        "modeStatus": "unsupported",
+        "modeCorrect": null,
+        "allChecksPassed": false
+      }
+    ]
+  },
+  "knownLimitations": [
+    "Firefox mode classification is unsupported; the official page converts its error to false. Firefox headless is not supported.",
+    "The historical 0.9 Dolphin miss had no internal trace. A same-kind 4/6/6 concurrency miss was reproduced and fixed with serial gathering; see reports/dolphin-serial-fix-ko.md. Broad reliability is not guaranteed."
+  ]
+}

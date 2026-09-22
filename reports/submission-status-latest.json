@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-09-22T10:42:47.511807+00:00",
+  "uid": 10,
+  "running": true,
+  "restartCount": 0,
+  "externalValidatorHotkeys": [
+    "5CAu5z6ForwyuC1KwFvpaawvhHMory7CdM6e1Y6dEx3TL6HT",
+    "5ECKL59gbSMghFSYqsBJEQ2HGa3zCm56A2mRX46yGxBv7s61",
+    "5Ft6tUwenn6oeRdBHN4c8NbqBSvCnew2FJqdSQBhC4oWSL61",
+    "5GH3mzBhHtiaG36gxu33UEozGW5yHPbtPTGKqJYz3hEVdWDz",
+    "5GW3uC18qqyjkC5tm73zvZzYkhTQT4nBiDmwx4fGNt5LVi5w",
+    "5HK53Q3Foo3ypCEXEBJqGzDcW5DTjp2jcPsDqVQCyCV2Hhww"
+  ],
+  "externalQueryCount": 448,
+  "commitResponseLogCount": 448,
+  "firstExternalQuery": "2026-09-21 09:01:16.945",
+  "firstReveal": "2026-09-22 09:03:39.830",
+  "latestReveal": "2026-09-22 10:39:41.343",
+  "revealCount": 28,
+  "officialScore": null,
+  "officialSimilarity": null,
+  "scoreLookupStatus": "dashboard and storage OpenAPI returned HTTP 403; score unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-09-21T08:39:34.233705+00:00",
+  "isolatedProtocolTests": {
+    "signedQueryStatus": 200,
+    "encryptedCommitMatchesSubmission": true,
+    "privateFieldsHidden": true,
+    "repeatQueryStable": true,
+    "statePersistence": true,
+    "simulatedElapsedCooldownReveal": true,
+    "insufficientStakeStatus": 403
+  },
+  "productionSignedSelfQuery": {
+    "status": 403,
+    "reason": "Not enough stake",
+    "target": "69.197.178.133:8091"
+  },
+  "externalValidatorHotkeysObserved": [],
+  "actualValidatorReceiptVerified": false,
+  "productionCommitStateModifiedByTest": false,
+  "limitations": [
+    "Positive validator stake simulated only in isolated test server.",
+    "Public-address probe originated on this VPS; independent external reachability not proven.",
+    "Unsigned malformed HTTP probe returned 500; not a valid validator request."
+  ]
+}

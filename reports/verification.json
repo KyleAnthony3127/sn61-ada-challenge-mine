@@ -1,0 +1,2451 @@
+{
+  "version": "0.2",
+  "checkedAt": "2026-09-20T22:08:22.647476+00:00",
+  "sourceFiles": {
+    "ads_power.js": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+    "dolphin_anty.js": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+    "gologin.js": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+    "headless.js": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+    "multilogin.js": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+    "octo.js": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+  },
+  "nativeObservations": [
+    {
+      "label": "v02f-adspower-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:54:38.603Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 548
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 243
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 6634
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": true,
+          "ms": 2
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 30
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-adspower-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:54:29.951Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 530
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3237
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2232
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": true,
+          "ms": 2
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 6
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-adspower-headless-candidate",
+      "sourceSet": "candidate",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.54",
+      "checkedAt": "2026-09-20T21:54:58.554Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 890
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 111
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 6631
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": true,
+          "ms": 2
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 5
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 44
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-adspower-headless-u15",
+      "sourceSet": "u15",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.54",
+      "checkedAt": "2026-09-20T21:54:50.069Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 950
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3234
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2220
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": true,
+          "ms": 2
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 4
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-adspower-slot1-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.54",
+      "checkedAt": "2026-09-20T21:56:16.153Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 523
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 165
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 6648
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": true,
+          "ms": 2
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 29
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-adspower-slot1-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.54",
+      "checkedAt": "2026-09-20T21:56:07.814Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 509
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3235
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2219
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": true,
+          "ms": 2
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-adspower-slot2-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.54",
+      "checkedAt": "2026-09-20T21:56:37.501Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 543
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 146
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 6647
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": true,
+          "ms": 2
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 5
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 81
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-adspower-slot2-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.54",
+      "checkedAt": "2026-09-20T21:56:28.828Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 982
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3355
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2242
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": true,
+          "ms": 3
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 7
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-chrome150-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:58:09.729Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 517
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 64
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 429
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 95
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 32
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-chrome150-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:58:05.082Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 511
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 279
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 163
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 45
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 4
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-chrome150-headless-candidate",
+      "sourceSet": "candidate",
+      "mode": "headless",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:58:17.326Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 882
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 98
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 425
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 100
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 4
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 22
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-chrome150-headless-u15",
+      "sourceSet": "u15",
+      "mode": "headless",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:58:12.576Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 829
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 287
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 166
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 73
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-chrome152-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/152.0.7977.43",
+      "checkedAt": "2026-09-20T21:58:27.082Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 509
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 153
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 411
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 88
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 5
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 26
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-chrome152-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/152.0.7977.43",
+      "checkedAt": "2026-09-20T21:58:22.307Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 514
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 345
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 177
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 46
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-chrome152-headless-candidate",
+      "sourceSet": "candidate",
+      "mode": "headless",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/152.0.7977.43",
+      "checkedAt": "2026-09-20T21:58:36.163Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 828
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 167
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 408
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 86
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 23
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-chrome152-headless-u15",
+      "sourceSet": "u15",
+      "mode": "headless",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/152.0.7977.43",
+      "checkedAt": "2026-09-20T21:58:31.586Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 773
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 348
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 163
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 59
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 4
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-chrome153-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:58:45.619Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 516
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 87
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 404
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 63
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 20
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-chrome153-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:58:41.052Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 519
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 312
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 161
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 35
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-chrome153-headless-candidate",
+      "sourceSet": "candidate",
+      "mode": "headless",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:58:54.637Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 835
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 103
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 415
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 84
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 12
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-chrome153-headless-u15",
+      "sourceSet": "u15",
+      "mode": "headless",
+      "modeVerifiedByLaunch": true,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:58:49.984Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 787
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 300
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 161
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 65
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-dolphin-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:57:26.959Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 513
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 145
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": true,
+          "ms": 388
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 103
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 4
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 24
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-dolphin-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:57:24.966Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 521
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 300
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": true,
+          "ms": 169
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 46
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-dolphin-headless-candidate",
+      "sourceSet": "candidate",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:57:41.598Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 859
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 164
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": true,
+          "ms": 485
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 131
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 4
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 20
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-dolphin-headless-u15",
+      "sourceSet": "u15",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:57:38.787Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 803
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 348
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": true,
+          "ms": 179
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 142
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 8
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-gologin-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:56:54.790Z",
+      "fixture": "data page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2812
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": true,
+          "ms": 50
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2388
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 158
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 6
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 20
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-gologin-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:56:48.688Z",
+      "fixture": "data page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2869
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": true,
+          "ms": 191
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1290
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 26
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 10
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-gologin-headless-candidate",
+      "sourceSet": "candidate",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:57:09.982Z",
+      "fixture": "data page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 1409
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": true,
+          "ms": 31
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 395
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 179
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 6
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 25
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-gologin-headless-u15",
+      "sourceSet": "u15",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/150.0.7871.47",
+      "checkedAt": "2026-09-20T21:57:07.329Z",
+      "fixture": "data page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 1406
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": true,
+          "ms": 240
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 686
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 55
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 5
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-multilogin-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.43",
+      "checkedAt": "2026-09-20T21:55:17.429Z",
+      "fixture": "172.17.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1836
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 99
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 426
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 107
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": true,
+          "ms": 73
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 15
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-multilogin-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.43",
+      "checkedAt": "2026-09-20T21:55:13.783Z",
+      "fixture": "172.17.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1938
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 694
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 461
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 252
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": true,
+          "ms": 2563
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-multilogin-headless-candidate",
+      "sourceSet": "candidate",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.43",
+      "checkedAt": "2026-09-20T21:55:37.290Z",
+      "fixture": "172.17.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 514
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 147
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 447
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 239
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": true,
+          "ms": 245
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 12
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-multilogin-headless-u15",
+      "sourceSet": "u15",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/152.0.7977.43",
+      "checkedAt": "2026-09-20T21:55:34.776Z",
+      "fixture": "172.17.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 373
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 864
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 560
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 472
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": true,
+          "ms": 3401
+        },
+        "octo": {
+          "type": "boolean",
+          "value": false,
+          "ms": 1
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-octo-headed-candidate",
+      "sourceSet": "candidate",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:55:49.449Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 519
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 85
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 402
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 108
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 4
+        },
+        "octo": {
+          "type": "boolean",
+          "value": true,
+          "ms": 20
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-octo-headed-u15",
+      "sourceSet": "u15",
+      "mode": "headed",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:55:47.564Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": false,
+          "ms": 509
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 277
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 173
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 61
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 3
+        },
+        "octo": {
+          "type": "boolean",
+          "value": true,
+          "ms": 13
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    },
+    {
+      "label": "v02f-octo-headless-candidate",
+      "sourceSet": "candidate",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:55:56.441Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+        "gologin": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+        "dolphin_anty": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+        "ads_power": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+        "multilogin": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+        "octo": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 840
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 129
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 447
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 79
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 2
+        },
+        "octo": {
+          "type": "boolean",
+          "value": true,
+          "ms": 12
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": true
+    },
+    {
+      "label": "v02f-octo-headless-u15",
+      "sourceSet": "u15",
+      "mode": "headless",
+      "modeVerifiedByLaunch": false,
+      "browser": "Chrome/153.0.8010.36",
+      "checkedAt": "2026-09-20T21:55:54.113Z",
+      "fixture": "127.0.0.1 HTTP page scripts with official prelude",
+      "humanVerified": false,
+      "hashes": {
+        "headless": "5007cacb027c6e816e2dfe962bc868a951683ab114508ce26e597a0f9692c8ca",
+        "gologin": "74188a210ca50f2cf81dc74b568a851595c4b10ab1c6432199104b76742ec725",
+        "dolphin_anty": "56f9231b4972714f1b605bce6c0b84911662cf68f5cd2ca2580903d4543b1e5a",
+        "ads_power": "b93f4946b502c3609ba3490166bf608a8448617272f6f4e2818d3f1d04ed1d7a",
+        "multilogin": "28fb1c2429848f3d4876b5a12a235e0250787db94127ad58641e6abda6327f25",
+        "octo": "9ee0ccf542ea5c3ae43d6ac591d98d42ec27d02b8075e3a64e1fddeb85c06818"
+      },
+      "rows": {
+        "headless": {
+          "type": "boolean",
+          "value": true,
+          "ms": 836
+        },
+        "gologin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 306
+        },
+        "dolphin_anty": {
+          "type": "boolean",
+          "value": false,
+          "ms": 146
+        },
+        "ads_power": {
+          "type": "boolean",
+          "value": false,
+          "ms": 63
+        },
+        "multilogin": {
+          "type": "boolean",
+          "value": false,
+          "ms": 4
+        },
+        "octo": {
+          "type": "boolean",
+          "value": true,
+          "ms": 25
+        }
+      },
+      "diagnostic": null,
+      "cleanup": {
+        "url": true,
+        "frames": true
+      },
+      "currentSourceBundle": false
+    }
+  ],
+  "pairedNativeComparisons": [
+    {
+      "case": "v02f-adspower-headed",
+      "target": "ads_power",
+      "mode": "headed",
+      "browser": "Chrome/150.0.7871.47",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 2
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 2
+      }
+    },
+    {
+      "case": "v02f-adspower-headless",
+      "target": "ads_power",
+      "mode": "headless",
+      "browser": "Chrome/152.0.7977.54",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 2
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 2
+      }
+    },
+    {
+      "case": "v02f-adspower-slot1-headed",
+      "target": "ads_power",
+      "mode": "headed",
+      "browser": "Chrome/152.0.7977.54",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 2
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 2
+      }
+    },
+    {
+      "case": "v02f-adspower-slot2-headed",
+      "target": "ads_power",
+      "mode": "headed",
+      "browser": "Chrome/152.0.7977.54",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 2
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 3
+      }
+    },
+    {
+      "case": "v02f-chrome150-headed",
+      "target": "Chrome",
+      "mode": "headed",
+      "browser": "Chrome/150.0.7871.47",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      }
+    },
+    {
+      "case": "v02f-chrome150-headless",
+      "target": "Chrome",
+      "mode": "headless",
+      "browser": "Chrome/150.0.7871.47",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      }
+    },
+    {
+      "case": "v02f-chrome152-headed",
+      "target": "Chrome",
+      "mode": "headed",
+      "browser": "Chrome/152.0.7977.43",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      }
+    },
+    {
+      "case": "v02f-chrome152-headless",
+      "target": "Chrome",
+      "mode": "headless",
+      "browser": "Chrome/152.0.7977.43",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      }
+    },
+    {
+      "case": "v02f-chrome153-headed",
+      "target": "Chrome",
+      "mode": "headed",
+      "browser": "Chrome/153.0.8010.36",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      }
+    },
+    {
+      "case": "v02f-chrome153-headless",
+      "target": "Chrome",
+      "mode": "headless",
+      "browser": "Chrome/153.0.8010.36",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": null
+      }
+    },
+    {
+      "case": "v02f-dolphin-headed",
+      "target": "dolphin_anty",
+      "mode": "headed",
+      "browser": "Chrome/153.0.8010.36",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 388
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 169
+      }
+    },
+    {
+      "case": "v02f-dolphin-headless",
+      "target": "dolphin_anty",
+      "mode": "headless",
+      "browser": "Chrome/153.0.8010.36",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 485
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 179
+      }
+    },
+    {
+      "case": "v02f-gologin-headed",
+      "target": "gologin",
+      "mode": "headed",
+      "browser": "Chrome/150.0.7871.47",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 50
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 191
+      }
+    },
+    {
+      "case": "v02f-gologin-headless",
+      "target": "gologin",
+      "mode": "headless",
+      "browser": "Chrome/150.0.7871.47",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 31
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 240
+      }
+    },
+    {
+      "case": "v02f-multilogin-headed",
+      "target": "multilogin",
+      "mode": "headed",
+      "browser": "Chrome/152.0.7977.43",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 73
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 2563
+      }
+    },
+    {
+      "case": "v02f-multilogin-headless",
+      "target": "multilogin",
+      "mode": "headless",
+      "browser": "Chrome/152.0.7977.43",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 245
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 3401
+      }
+    },
+    {
+      "case": "v02f-octo-headed",
+      "target": "octo",
+      "mode": "headed",
+      "browser": "Chrome/153.0.8010.36",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 20
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 13
+      }
+    },
+    {
+      "case": "v02f-octo-headless",
+      "target": "octo",
+      "mode": "headless",
+      "browser": "Chrome/153.0.8010.36",
+      "sameBrowserVersion": true,
+      "currentSourceBundle": true,
+      "candidate": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 12
+      },
+      "U15": {
+        "productCorrect": true,
+        "modeMatchesRequested": true,
+        "errors": [],
+        "cleanup": true,
+        "productDurationMs": 25
+      }
+    }
+  ],
+  "nativePairCount": 18,
+  "formalValidation": "passed",
+  "nodeRegressionTests": 19,
+  "apiContractTest": "passed",
+  "officialScore": null,
+  "officialSimilarity": null,
+  "releaseQualified": false,
+  "limitations": [
+    "Local paired observations are not official scores or independent user accuracy.",
+    "No manually operated human Chrome verification.",
+    "Product modes reflect requested API mode; process flags not independently verified.",
+    "GoLogin uses data pages due HTTP resolver blocking; other products use HTTP.",
+    "Underlying OS is Linux; some commercial profiles emulate other OS configurations.",
+    "Dolphin uses newly created empty profiles with --no-sandbox; existing profiles were not modified.",
+    "GoLogin ICE-only evidence is intentionally not accepted without independent Intl contradiction.",
+    "No Windows/macOS native execution or private-validator configuration coverage.",
+    "Firefox product false positive fixed; mode classification explicitly unsupported before modal print.",
+    "Audio phase comparison tolerates small numerical cancellation residuals.",
+    "Synchronous API calls cannot be forcibly interrupted; expired timing evidence is rejected after return.",
+    "Official similarity and score not executed; container verification is a separate hash-bound report."
+  ],
+  "containerVerified": true,
+  "containerImage": "sha256:df5e01bb50e2bb5d9e0b5b10b15d6eb1c5e01c7c240c32521cbf93f2b80e345e"
+}

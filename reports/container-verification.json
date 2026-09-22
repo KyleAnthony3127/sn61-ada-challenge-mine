@@ -1,0 +1,132 @@
+{
+  "checkedAt": "2026-09-20T21:59:39.160293+00:00",
+  "tag": "ada-challenge-mine:0.2",
+  "sourceFiles": {
+    "ads_power.js": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+    "dolphin_anty.js": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075",
+    "gologin.js": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+    "headless.js": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+    "multilogin.js": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+    "octo.js": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f"
+  },
+  "checks": [
+    {
+      "check": "image_platform_and_default_nonroot_user",
+      "passed": true
+    },
+    {
+      "check": "health_endpoint",
+      "passed": true,
+      "detail": {
+        "status": "ok"
+      }
+    },
+    {
+      "check": "valid_requests_exact_six_files_and_hashes",
+      "passed": true,
+      "detail": 6
+    },
+    {
+      "check": "invalid_requests_return_422",
+      "passed": true,
+      "detail": 9
+    },
+    {
+      "check": "method_and_route_contract",
+      "passed": true
+    },
+    {
+      "check": "concurrent_responses_deterministic",
+      "passed": true,
+      "detail": 32
+    },
+    {
+      "check": "runtime_files_clean_and_match_manifest",
+      "passed": true
+    },
+    {
+      "check": "installed_dependencies_consistent",
+      "passed": true
+    },
+    {
+      "check": "docker_healthcheck_and_readonly_runtime",
+      "passed": true
+    },
+    {
+      "check": "restart_preserves_submission",
+      "passed": true
+    },
+    {
+      "check": "no_application_traceback",
+      "passed": true
+    },
+    {
+      "check": "graceful_stop_exit_zero",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "buildInputs": {
+    "Dockerfile": "a4da480d46d6ff6a682107ce7d7b6d99222554f059523e66eb0ceee4b5bdfa20",
+    ".dockerignore": "5fa0baf7cc95192d9684e14075447fdd372dd1738c14d8cf2cbe6e020745ecd9",
+    "requirements.lock": "0483743b67ffa36808e6e259dc694847a2130e8082ed46eb092f318dab528a57",
+    "src/app.py": "378bb48b0f0facbbc93f23948db18a5595e23289f86bb314e086b5bf0c41fdc6"
+  },
+  "imageId": "sha256:df5e01bb50e2bb5d9e0b5b10b15d6eb1c5e01c7c240c32521cbf93f2b80e345e",
+  "imageSizeBytes": 203944885,
+  "platform": "linux/amd64",
+  "runtime": {
+    "uid": 10001,
+    "python": "3.10.21",
+    "files": [
+      "app.py",
+      "commit/ads_power.js",
+      "commit/dolphin_anty.js",
+      "commit/gologin.js",
+      "commit/headless.js",
+      "commit/multilogin.js",
+      "commit/octo.js",
+      "requirements.lock"
+    ],
+    "sources": {
+      "headless.js": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+      "multilogin.js": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+      "gologin.js": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+      "ads_power.js": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+      "octo.js": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f",
+      "dolphin_anty.js": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075"
+    },
+    "fileHashes": {
+      "app.py": "378bb48b0f0facbbc93f23948db18a5595e23289f86bb314e086b5bf0c41fdc6",
+      "requirements.lock": "0483743b67ffa36808e6e259dc694847a2130e8082ed46eb092f318dab528a57",
+      "commit/headless.js": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+      "commit/multilogin.js": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+      "commit/gologin.js": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+      "commit/ads_power.js": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+      "commit/octo.js": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f",
+      "commit/dolphin_anty.js": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075"
+    },
+    "packages": {
+      "wheel": "0.46.3",
+      "setuptools": "79.0.1",
+      "pip": "23.0.1",
+      "packaging": "26.3",
+      "idna": "3.20",
+      "h11": "0.16.0",
+      "annotated-types": "0.8.0",
+      "starlette": "1.6.0",
+      "annotated-doc": "0.0.5",
+      "typing_extensions": "4.16.0",
+      "uvicorn": "0.34.3",
+      "exceptiongroup": "1.3.1",
+      "pydantic": "2.13.5",
+      "pydantic_core": "2.46.5",
+      "anyio": "4.15.1",
+      "fastapi": "0.135.1",
+      "click": "8.5.0",
+      "typing-inspection": "0.4.4"
+    }
+  },
+  "ephemeralPortReassignedOnRestart": true,
+  "testContainerRemoved": true
+}

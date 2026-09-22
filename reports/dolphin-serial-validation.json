@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-09-20T22:08:11.408598+00:00",
+  "sourceFiles": {
+    "headless.js": "255ba4727fc0cfa850b6025a657aa2b902a0f2c76e00f0586e99e5d37b113b31",
+    "multilogin.js": "5178272c37f66032e48eed90d7bd7ee97bc67c557eaffaee39f8b99adfe23fd2",
+    "gologin.js": "6ca394ccac59ac7841a12d883caa0e204f793c5973073e0f8c944bec13aff20b",
+    "ads_power.js": "5d36d8676bf6b4e5fc5e855435955142b7be2da9108b89927d3b80a4c11acfbe",
+    "octo.js": "9928b27536be28630214f59fff5b48a6ada49f4c3697d3352c54abe2db4e995f",
+    "dolphin_anty.js": "f84be7a7197816e94dd07945f0c6aa5a3155c03575d7f435cf6a3f4785d84075"
+  },
+  "nodeRegressionTestsPassed": 19,
+  "nativePairCount": 18,
+  "nativeObservations": 36,
+  "reproducedOldConcurrencyMiss": {
+    "counts": [
+      4,
+      6,
+      6
+    ],
+    "misses": 1,
+    "trials": 80
+  },
+  "fixedSerialTrialCount": 80,
+  "fixedSerialMisses": 0,
+  "localScores": [
+    1.0,
+    1.0
+  ],
+  "localRunsPerScore": 13,
+  "dolphinProfiles": "new disposable per driver run",
+  "reproducedConcurrencyMissFixed": true,
+  "historicalUninstrumentedMissCauseConfirmed": false,
+  "normalBrowserRuns": 12,
+  "normalBrowserProductFalsePositives": 0,
+  "firefoxModeSolved": false,
+  "firefoxModeStatus": "unsupported",
+  "containerVerified": true,
+  "imageId": "sha256:df5e01bb50e2bb5d9e0b5b10b15d6eb1c5e01c7c240c32521cbf93f2b80e345e",
+  "actualHumanVerified": false,
+  "officialScore": null,
+  "officialSimilarity": null,
+  "releaseQualified": false
+}
